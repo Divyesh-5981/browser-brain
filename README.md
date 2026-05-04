@@ -4,7 +4,7 @@ A fully private AI assistant that lives inside your browser. Browser Brain runs 
 
 It can read pages, click buttons, fill forms, run JavaScript, and answer questions about any site you visit.
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/34f00558-2d77-4f92-ae29-899077845131" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f6d5c7fa-3c06-4653-80dd-5023ce398c68" />
 
 ## Why Browser Brain?
 
