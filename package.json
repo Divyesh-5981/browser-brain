@@ -1,0 +1,29 @@
+{
+  "name": "browser-brain",
+  "description": "Private browser AI agent powered by local Gemma 4 via WebGPU",
+  "license": "Apache-2.0",
+  "version": "0.3.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "dev:firefox": "wxt -b firefox",
+    "build": "wxt build --mode development",
+    "build:prod": "wxt build",
+    "build:firefox": "wxt build -b firefox",
+    "zip": "wxt zip",
+    "zip:firefox": "wxt zip -b firefox",
+    "compile": "tsc --noEmit",
+    "postinstall": "wxt prepare"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3",
+    "wxt": "0.20.25"
+  },
+  "dependencies": {
+    "@fontsource/geist-sans": "5.2.5",
+    "@huggingface/transformers": "4.2.0",
+    "@kessler/gemma-agent": "2.0.0",
+    "marked": "18.0.3",
+    "onnxruntime-web": "1.26.0-dev.20260416-b7804b056c"
+  }
+}
